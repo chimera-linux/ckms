@@ -689,7 +689,7 @@ def do_uninstall(cmd):
 
     slinkr = slinkp.resolve()
     # installed module does not match this...
-    if slinkr.is_dir() and slinkr.parent.parent.name != pkg.pkgver:
+    if slinkr.is_dir() and slinkr.parent.parent.name != pkg.version:
         return
 
     slinkp.unlink(missing_ok = True)
